@@ -1,0 +1,11 @@
+# core: stitch.py
+numpy
+scipy
+
+# demo notebook (stitch_demo.ipynb)
+matplotlib
+litebird_sim==0.16.0
+jupyter
+
+# tests
+pytest

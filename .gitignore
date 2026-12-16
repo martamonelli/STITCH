@@ -1,0 +1,15 @@
+# figures produced by the demo notebook
+output/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
